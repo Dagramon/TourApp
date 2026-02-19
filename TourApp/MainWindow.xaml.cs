@@ -23,6 +23,26 @@ namespace TourApp
         public MainWindow()
         {
             InitializeComponent();
+            Manager.MainFrame = MainFrame;
+            MainFrame.Navigate(new Pages.HotelPage());
+        }
+
+        private void GoBack(object sender, RoutedEventArgs e)
+        {
+            Manager.MainFrame.GoBack();
+        }
+
+        private void MainFrame_ContentRendered(object sender, EventArgs e)
+        {
+            if (MainFrame.CanGoBack)
+                ButtonBack.Visibility = Visibility.Visible;
+            else
+                ButtonBack.Visibility = Visibility.Hidden;
+        }
+
+        private void OpenTours_Click(object sender, RoutedEventArgs e)
+        {
+            MainFrame.Navigate(new Pages.TourPage());
         }
     }
 }

@@ -1,0 +1,89 @@
+﻿<Page x:Class="TourApp.Pages.TourPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TourApp.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="TourPage">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        <WrapPanel Orientation="Vertical">
+            <StackPanel Orientation="Vertical">
+                <TextBlock Text="Введите название для поиска"
+                           FontSize="20"
+                           TextAlignment="Right"/>
+                <TextBox Width="225"
+                         FontSize="20"
+                         Name="TBoxSearch"
+                         TextChanged="TBoxSearch_TextChanged"/>
+            </StackPanel>
+            <ComboBox Width="225"
+                      Height="25"
+                      Name="ComboType"
+                      SelectionChanged="ComboType_SelectionChanged"
+                      DisplayMemberPath="Name"/>
+            <CheckBox x:Name="CheckActual"
+                      Checked="CheckActual_Checked"
+                      Unchecked="CheckActual_Checked"
+                      Content="Показывать только актуальные туры"
+                      FontSize="20"/>
+        </WrapPanel>
+        <ListView 
+                 x:Name="ToursList"
+                 Grid.Column="1"
+                 ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                 HorizontalContentAlignment="Center">
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel Orientation="Horizontal"
+                               HorizontalAlignment="Center"/>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Margin="20" Width="400">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="70"/>
+                            <RowDefinition Height="310"/>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition Height="auto"/>
+                        </Grid.RowDefinitions>
+                        <Image Width="250"
+                               Grid.Row="1"
+                               Stretch="UniformToFill"
+                               HorizontalAlignment="Center"
+                               Margin="5">
+                            <Image.Source>
+                                <Binding Path="ImagePreview">
+                                    <Binding.TargetNullValue>
+                                        <ImageSource>/Resources/NoTours.png</ImageSource>
+                                    </Binding.TargetNullValue>
+                                </Binding>
+                            </Image.Source>
+                        </Image>
+                        <StackPanel Orientation="Vertical">
+                            <TextBlock Text="{Binding Name}"
+                                       VerticalAlignment="Center"
+                                       TextAlignment="Center"
+                                       Width="390"
+                                       TextWrapping="Wrap"
+                                       HorizontalAlignment="Center"
+                                       Margin="5 5"
+                                       FontSize="26"
+                                       Grid.Row="0"/>
+                            <TextBlock Text="{Binding Price, StringFormat={}{0:} Рублей}"/>
+                            <TextBlock Text="{Binding ActualText}"/>
+                            <TextBlock Text="{Binding TicketCount}"/>
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>

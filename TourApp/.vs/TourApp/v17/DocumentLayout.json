@@ -3,19 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\tourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\tourpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\tourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\tourpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\hotelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\hotelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\hotelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\hotelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|TourApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\addedithotelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\addedithotelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
-      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:tour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\pages\\addedithotelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:pages\\addedithotelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\tourmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:tourmodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|c:\\users\\328-2\\desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\tourapp\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC48FF26-D5E4-495B-BB14-86DC868B7946}|TourApp.csproj|solutionrelative:manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -25,23 +58,74 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TourApp",
-              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\TourApp.csproj",
-              "RelativeDocumentMoniker": "TourApp.csproj",
-              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\TourApp.csproj",
-              "RelativeToolTip": "TourApp.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-18T04:49:10.059Z",
+              "DocumentIndex": 2,
+              "Title": "Pages\\HotelPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\HotelPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\HotelPage.xaml.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\HotelPage.xaml.cs",
+              "RelativeToolTip": "Pages\\HotelPage.xaml.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAxwC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T05:04:51.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:46:12.598Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TourPage.xaml",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\TourPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\TourPage.xaml",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\TourPage.xaml",
+              "RelativeToolTip": "Pages\\TourPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T05:43:53.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pages\\TourPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\TourPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\TourPage.xaml.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\TourPage.xaml.cs",
+              "RelativeToolTip": "Pages\\TourPage.xaml.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwCEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:04:29.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HotelPage.xaml",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\HotelPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\HotelPage.xaml",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\HotelPage.xaml",
+              "RelativeToolTip": "Pages\\HotelPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T05:00:31.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -53,15 +137,79 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "DocumentIndex": 6,
+              "Title": "AddEditHotelPage.xaml",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\AddEditHotelPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddEditHotelPage.xaml",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\AddEditHotelPage.xaml",
+              "RelativeToolTip": "Pages\\AddEditHotelPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T05:17:17.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Hotel.cs",
+              "RelativeDocumentMoniker": "Hotel.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Hotel.cs",
+              "RelativeToolTip": "Hotel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABoAAAAeAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T04:46:12.598Z",
+              "WhenOpened": "2026-02-19T05:28:42.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tour.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Tour.cs",
+              "RelativeDocumentMoniker": "Tour.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Tour.cs",
+              "RelativeToolTip": "Tour.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAxwBkAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:00:28.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddEditHotelPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\AddEditHotelPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddEditHotelPage.xaml.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Pages\\AddEditHotelPage.xaml.cs",
+              "RelativeToolTip": "Pages\\AddEditHotelPage.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABwAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T05:22:43.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TourModel.Context.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\TourModel.Context.cs",
+              "RelativeDocumentMoniker": "TourModel.Context.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\TourModel.Context.cs",
+              "RelativeToolTip": "TourModel.Context.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:58:23.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Manager.cs",
+              "RelativeDocumentMoniker": "Manager.cs",
+              "ToolTip": "C:\\Users\\328-2\\Desktop\\\u043A\u0430\u0440\u0430\u043C\u043E\u0432\\tours\\TourApp\\Manager.cs",
+              "RelativeToolTip": "Manager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:41:05.142Z",
               "EditorCaption": ""
             }
           ]

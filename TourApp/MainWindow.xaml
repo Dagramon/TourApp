@@ -17,10 +17,53 @@
             <RowDefinition Height="*"/>
             <RowDefinition Height="25"/>
         </Grid.RowDefinitions>
-        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Background="Beige">
-            <Image Source="/logo.png" Height="75" Width="75" HorizontalAlignment="Left"></Image>
-            <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center" >ТурАгенство</TextBlock>
-            <Button VerticalAlignment="Center" HorizontalAlignment="Right" Height="50" Width="150" Margin="5">Назад</Button>
+        <Border Grid.Row="0"
+                Background="Aquamarine"
+                Grid.ColumnSpan="2"/>
+        <Border Grid.Row="2"
+                Background="Blue"
+                Grid.ColumnSpan="2"
+                Grid.RowSpan="2"/>
+        <Image Source="/logo.png"
+               Height="75"
+               Width="75"
+               HorizontalAlignment="Left"
+               Grid.Row="0"/>
+        <TextBlock VerticalAlignment="Center"
+                   HorizontalAlignment="Center"
+                   Grid.ColumnSpan="2">
+            ТурАгенство
+        </TextBlock>
+        <StackPanel Orientation="Horizontal"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Right">
+
+            <Button Name="ButtonBack"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Right"
+                    Height="50"
+                    Width="100"
+                    Margin="5"
+                    Grid.Column="1"
+                    Click="GoBack">
+                Назад
+            </Button>
+            <Button Name="OpenTours"
+                    Grid.Column="1"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Right"
+                    Height="50"
+                    Width="100"
+                    Margin="5"
+                    Click="OpenTours_Click"
+                    >
+                Открыть туры
+            </Button>
+
         </StackPanel>
+        <Frame Grid.Row="1"
+               Name="MainFrame"
+               ContentRendered="MainFrame_ContentRendered"
+               />
     </Grid>
 </Window>
