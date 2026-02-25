@@ -26,7 +26,10 @@ namespace TourApp.Pages
             InitializeComponent();
 
             if (selectedHotel != null)
+            {
                 _currentHotel = selectedHotel;
+                _currentHotel.id = selectedHotel.id;
+            }
 
             DataContext = _currentHotel;
             ComboCountries.ItemsSource = TourBaseKaramovEntities.GetContext().Countries.ToList();
@@ -47,8 +50,14 @@ namespace TourApp.Pages
                 MessageBox.Show(errors.ToString());
                 return;
             }
+
+            MessageBox.Show(_currentHotel.id.ToString(), "сообщение");
+
             if (_currentHotel.id == 0)
+            {
+                _currentHotel.id = TourBaseKaramovEntities.GetContext().Hotels.Max(h => h.id) + 1;
                 TourBaseKaramovEntities.GetContext().Hotels.Add(_currentHotel);
+            }
             try
             {
                 TourBaseKaramovEntities.GetContext().SaveChanges();
